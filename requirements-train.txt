@@ -1,0 +1,6 @@
+# Optional packages for the original standalone plotting/evaluation scripts.
+# Note: SignBridge AI's built-in ISL Studio trainer uses pure NumPy for train/test
+# splitting and metrics, so these are NOT required to run the app or Studio.
+scikit-learn>=1.3.0
+seaborn>=0.13.0
+matplotlib>=3.8.0

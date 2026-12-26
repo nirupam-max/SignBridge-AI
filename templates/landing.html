@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SignBridge AI — Real-Time Indian Sign Language to Speech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/css/app.css"/>
+</head>
+<body>
+  <main class="landing-wrap">
+    <section class="landing-card">
+      <div style="display:flex;justify-content:center;align-items:center;gap:12px;">
+        <div class="brand-mark" style="width:56px;height:56px;">
+          <img src="/static/logo.png" alt="SignBridge AI logo"/>
+        </div>
+        <span class="pill teal">Indian Sign Language · Assistive AI</span>
+      </div>
+
+      <h1 class="landing-title">SignBridge <span>AI</span></h1>
+      <p class="landing-desc">
+        Real-time Indian Sign Language recognition, sentence construction, and voice output in
+        <strong>English</strong>, <strong>Telugu</strong>, and <strong>Hindi</strong> — powered by your local webcam.
+      </p>
+
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="/app" class="btn btn-primary btn-lg">Open Translator →</a>
+        <a href="/studio" class="btn btn-ghost btn-lg">ISL Training Studio</a>
+      </div>
+
+      <div class="feature-strip">
+        <div class="feature-box">
+          <strong>Local Computer Vision</strong>
+          <span>MediaPipe hand landmarks and LSTM inference run directly on your PC.</span>
+        </div>
+        <div class="feature-box">
+          <strong>{{ model.vocabulary_count or 27 }} Supported ISL Signs</strong>
+          <span>Real trained GestureTalk model ({{ model.model_id or 'v1.0-legacy' }}), expandable via the Studio.</span>
+        </div>
+        <div class="feature-box">
+          <strong>Spoken Voice Output</strong>
+          <span>Speak, repeat, and stop in English, Telugu, Hindi &amp; 18 more languages.</span>
+        </div>
+      </div>
+
+      <p style="margin-top:24px;font-size:0.78rem;color:var(--muted);">
+        Built on the GestureTalk project · Assistive communication tool, not a replacement for a qualified human interpreter.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

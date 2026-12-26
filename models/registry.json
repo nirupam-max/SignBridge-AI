@@ -1,0 +1,21 @@
+{
+  "active_model_id": "v1.0-legacy",
+  "models": [
+    {
+      "id": "v1.0-legacy",
+      "name": "GestureTalk Legacy LSTM (27 ISL signs + NO_SIGN)",
+      "model_path": "C:\\Users\\sunku\\OneDrive\\Desktop\\GestureTalk-main\\isl_lstm_model.keras",
+      "labels_path": "C:\\Users\\sunku\\OneDrive\\Desktop\\GestureTalk-main\\labels.npy",
+      "sequence_length": 20,
+      "feature_dim": 126,
+      "extractor_mode": "legacy_v1",
+      "num_classes": 28,
+      "notes": "Original trained GestureTalk model. Labels loaded from labels.npy (alphabetical order matching train_lstm_model.py, NOT labels.csv).",
+      "metrics": {
+        "reported_val_accuracy": 95.48
+      },
+      "created_at": "legacy",
+      "is_legacy": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (never upload!)
+venv/
+.venv/
+.venv1/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs & temp
+logs/
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Raw webcam recordings collected locally (optional large data)
+dataset/
+
+# Backups
+backups_before_fix/
